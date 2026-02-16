@@ -1,0 +1,24 @@
+======================================================================
+IBM QUANTUM HARDWARE RESULTS
+======================================================================
+
+Backend: ibm_torino
+Job ID: d68u6o1v6o8c73d76ltg
+Timestamp: 20260215_161650
+Agents: 3
+Traitors: [2]
+Shots: 1024
+
+Measurement Outcomes:
+  100: 504
+  011: 460
+  110: 20
+  001: 13
+  010: 8
+  000: 8
+  101: 6
+  111: 5
+
+Detected Traitors: [2]
+Expected Traitors: [2]
+Detection Status: CORRECT
